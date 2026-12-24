@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_updated": "2026年12月23日",
-    "last_fetch": "2026-12-23 15:16 UTC",
+    "last_updated": "2026年12月24日",
+    "last_fetch": "2026-12-24 15:09 UTC",
     "sources": [
       "manual",
       "github_api"
@@ -23,9 +23,9 @@
     "patents": "157.6万项"
   },
   "github": {
-    "langchain_stars": 151135,
-    "dify_stars": 163592,
-    "openclaw_stars": 396660,
+    "langchain_stars": 151145,
+    "dify_stars": 163654,
+    "openclaw_stars": 396722,
     "coze_repo_stars": 0
   },
   "news": {
